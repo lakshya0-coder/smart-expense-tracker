@@ -1,0 +1,38 @@
+================================================================
+          SMART EXPENSE TRACKER - AI INSIGHTS REPORT
+          Generated At: 2026-12-23 12:44:02
+================================================================
+
+--- RECORDED EXPENSES ---
+No.  Date         Category           Amount
+--------------------------------------------
+1    2026-11-28   Food         ₹    450.00
+2    2026-11-29   Travel       ₹  1,200.00
+3    2026-12-03   Shopping     ₹  3,200.00
+4    2026-12-10   Food         ₹  1,850.00
+5    2026-12-15   Study        ₹    900.00
+6    2026-12-20   Travel       ₹  1,100.00
+
+--- SUMMARY ---
+Total Entries : 6
+Total Spend   : ₹8,700.00
+Average Entry : ₹1,450.00
+
+--- CATEGORY-WISE BREAKDOWN ---
+Food       |#####---------------| ₹ 2,300.00 ( 26.4%)
+Travel     |#####---------------| ₹ 2,300.00 ( 26.4%)
+Shopping   |#######-------------| ₹ 3,200.00 ( 36.8%)
+Study      |##------------------| ₹   900.00 ( 10.3%)
+
+--- MONTHLY SUMMARY ---
+2026-11 | Entries: 2   | Total: ₹ 1,650.00 | Avg: ₹  825.00 | [WITHIN BUDGET]
+2026-12 | Entries: 4   | Total: ₹ 7,050.00 | Avg: ₹1,762.50 | [WITHIN BUDGET]
+
+--- AI INSIGHTS ---
+• [TOP CATEGORY] Highest spending is in 'Shopping' with ₹3,200.00 (36.8% of total spend).
+• [ALERT] 'Travel' overspent by ₹300.00 (Spent: ₹2,300.00 / Budget: ₹2,000.00).
+• [ALERT] 'Shopping' overspent by ₹700.00 (Spent: ₹3,200.00 / Budget: ₹2,500.00).
+• [SAVING TIP] Apply the 48-hour rule before non-essential purchases and review impulse buys. Skipping just 25% of discretionary shopping saves ₹800.00.
+• [BIGGEST SINGLE EXPENSE] ₹3,200.00 on Shopping (2026-12-03).
+
+================================================================
